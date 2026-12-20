@@ -1,0 +1,14 @@
+{
+  "name": "kyra-cli",
+  "version": "1.0.0",
+  "description": "CLI oficial da KyraCloud para gerenciar seus apps pela API pública (kyc_).",
+  "bin": {
+    "kyra": "./kyra.js"
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
